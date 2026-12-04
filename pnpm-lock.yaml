@@ -173,7 +173,7 @@ importers:
     dependencies:
       '@base-ui/react':
         specifier: 1.9.0
-        version: 1.9.0(patch_hash=e3460db830f274f846c775ab1eff52f56a83ac3ae26e11e796d903ba8c2008f9)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.9.0(patch_hash=e3460db830f274f846c775ab1eff52f56a83ac3ae26e11e796d903ba8c2008f9)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@logtape/logtape':
         specifier: 2.4.3
         version: 2.4.3
@@ -188,19 +188,19 @@ importers:
         version: 0.5.20(tailwindcss@4.3.5)
       '@visx/axis':
         specifier: 4.0.0
-        version: 4.0.0(@types/react@19.3.0)(react@19.3.1)
+        version: 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/grid':
         specifier: 4.0.0
-        version: 4.0.0(@types/react@19.3.0)(react@19.3.1)
+        version: 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/group':
         specifier: 4.0.0
-        version: 4.0.0(@types/react@19.3.0)(react@19.3.1)
+        version: 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/scale':
         specifier: 4.0.0
         version: 4.0.0
       '@visx/shape':
         specifier: 4.0.0
-        version: 4.0.0(@types/react@19.3.0)(react@19.3.1)
+        version: 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@webext-core/proxy-service':
         specifier: 3.0.2
         version: 3.0.2(@webext-core/messaging@4.0.2)
@@ -227,7 +227,7 @@ importers:
         version: 11.5.3
       lucide-react:
         specifier: 1.78.0
-        version: 1.78.0(@types/react@19.3.0)(react@19.3.1)
+        version: 1.78.0(@types/react@19.3.3)(react@19.3.1)
       lucide-static:
         specifier: 1.78.0
         version: 1.78.0
@@ -299,11 +299,11 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       '@types/react':
-        specifier: 19.3.0
-        version: 19.3.0
+        specifier: 19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: 19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@types/semver':
         specifier: 7.8.0
         version: 7.8.0
@@ -2022,8 +2022,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/semver@7.8.0':
     resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
@@ -5579,19 +5579,19 @@ snapshots:
       '@babel/helper-string-parser': 7.29.15
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@base-ui/react@1.9.0(patch_hash=e3460db830f274f846c775ab1eff52f56a83ac3ae26e11e796d903ba8c2008f9)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@base-ui/react@1.9.0(patch_hash=e3460db830f274f846c775ab1eff52f56a83ac3ae26e11e796d903ba8c2008f9)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 8.1.4
-      '@base-ui/utils': 0.5.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@base-ui/utils': 0.5.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@floating-ui/utils': 0.2.12
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@base-ui/utils@0.5.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@base-ui/utils@0.5.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 8.1.4
       '@floating-ui/utils': 0.2.12
@@ -5600,7 +5600,7 @@ snapshots:
       reselect: 5.3.0
       use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@cacheable/memory@2.2.0':
     dependencies:
@@ -6865,11 +6865,11 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.4
 
@@ -7092,40 +7092,40 @@ snapshots:
     dependencies:
       valibot: 1.5.0(@typescript/typescript6@6.0.2)
 
-  '@visx/axis@4.0.0(@types/react@19.3.0)(react@19.3.1)':
+  '@visx/axis@4.0.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@visx/group': 4.0.0(@types/react@19.3.0)(react@19.3.1)
+      '@visx/group': 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/point': 4.0.0
       '@visx/scale': 4.0.0
-      '@visx/shape': 4.0.0(@types/react@19.3.0)(react@19.3.1)
-      '@visx/text': 4.0.0(@types/react@19.3.0)(react@19.3.1)
+      '@visx/shape': 4.0.0(@types/react@19.3.3)(react@19.3.1)
+      '@visx/text': 4.0.0(@types/react@19.3.3)(react@19.3.1)
       classnames: 2.5.1
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@visx/curve@4.0.0':
     dependencies:
       '@visx/vendor': 4.0.0
 
-  '@visx/grid@4.0.0(@types/react@19.3.0)(react@19.3.1)':
+  '@visx/grid@4.0.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@visx/curve': 4.0.0
-      '@visx/group': 4.0.0(@types/react@19.3.0)(react@19.3.1)
+      '@visx/group': 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/point': 4.0.0
       '@visx/scale': 4.0.0
-      '@visx/shape': 4.0.0(@types/react@19.3.0)(react@19.3.1)
+      '@visx/shape': 4.0.0(@types/react@19.3.3)(react@19.3.1)
       classnames: 2.5.1
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@visx/group@4.0.0(@types/react@19.3.0)(react@19.3.1)':
+  '@visx/group@4.0.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       classnames: 2.5.1
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@visx/point@4.0.0': {}
 
@@ -7133,24 +7133,24 @@ snapshots:
     dependencies:
       '@visx/vendor': 4.0.0
 
-  '@visx/shape@4.0.0(@types/react@19.3.0)(react@19.3.1)':
+  '@visx/shape@4.0.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@visx/curve': 4.0.0
-      '@visx/group': 4.0.0(@types/react@19.3.0)(react@19.3.1)
+      '@visx/group': 4.0.0(@types/react@19.3.3)(react@19.3.1)
       '@visx/scale': 4.0.0
       '@visx/vendor': 4.0.0
       classnames: 2.5.1
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@visx/text@4.0.0(@types/react@19.3.0)(react@19.3.1)':
+  '@visx/text@4.0.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       classnames: 2.5.1
       react: 19.3.1
       reduce-css-calc: 1.3.0
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@visx/vendor@4.0.0':
     dependencies:
@@ -9301,11 +9301,11 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.78.0(@types/react@19.3.0)(react@19.3.1):
+  lucide-react@1.78.0(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   lucide-static@1.78.0: {}
 
