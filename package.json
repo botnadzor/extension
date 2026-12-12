@@ -88,7 +88,7 @@
     "@orpc/openapi": "1.16.5",
     "@orpc/openapi-client": "1.16.5",
     "@orpc/zod": "1.16.5",
-    "@rolldown/plugin-babel": "0.2.4",
+    "@rolldown/plugin-babel": "0.3.2",
     "@stylistic/eslint-plugin": "5.10.0",
     "@tailwindcss/vite": "4.3.5",
     "@tsconfig/node-ts": "23.6.5",
